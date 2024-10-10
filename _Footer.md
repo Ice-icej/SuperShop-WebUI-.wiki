@@ -13,7 +13,6 @@ vue复制代码<template>
   <div>
     <button @click="scrollToTop" class="scroll-top-btn">回到顶部</button>
     <div class="content">
-      <!-- 这里放你的内容，足够多以便需要滚动 -->
       <p v-for="n in 100" :key="n">这是内容 {{ n }}</p>
     </div>
   </div>
@@ -101,7 +100,7 @@ vue
 
 ### 完整代码
 
-以下是整合后的完整代码：
+完整代码：
 
 ```
 vue复制代码<template>
